@@ -1,0 +1,73 @@
+{
+  "checkedAt": "2026-12-02",
+  "google": {
+    "index": 0,
+    "cid": "12076790025676561983",
+    "name": "寿司酒場 鈴丸｜本格寿司と創作和食 富山駅前",
+    "address": "〒930-0093 富山県富山市内幸町２−１４ 内幸ビルＡ館 2F",
+    "phone": "050-8888-1293",
+    "hours": "17:00〜翌0:00（料理L.O.23:00／ドリンクL.O.23:30）",
+    "closed": "火曜日・水曜日",
+    "schedule": {
+      "Mon": [
+        [
+          "17:00",
+          "00:00"
+        ]
+      ],
+      "Thu": [
+        [
+          "17:00",
+          "00:00"
+        ]
+      ],
+      "Fri": [
+        [
+          "17:00",
+          "00:00"
+        ]
+      ],
+      "Sat": [
+        [
+          "17:00",
+          "00:00"
+        ]
+      ],
+      "Sun": [
+        [
+          "17:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=12076790025676561983",
+    "https://www.hotpepper.jp/strJ003763809/",
+    "https://www.hotpepper.jp/strJ003763809/course/",
+    "https://www.hotpepper.jp/strJ003763809/tel/",
+    "https://suzumaru.foodre.jp/"
+  ],
+  "photoSource": {
+    "folder": "15bq9SccfaAU6PryVS8wFOGD09xh009CO",
+    "hero": {
+      "driveId": "1BBJtWsvzH3_xtzwAmYbx4rmFsEXbYEG7",
+      "title": "LINE_ALBUM_鈴丸_251014_9.jpg",
+      "width": 1280,
+      "height": 1280
+    },
+    "detail": {
+      "driveId": "1VUPUXHBqDWP1urc6V3c-P2qa6RZ7-HsV",
+      "title": "LINE_ALBUM_鈴丸_251014_8.jpg",
+      "width": 1280,
+      "height": 1280
+    }
+  },
+  "omissions": [
+    "旧公式サイトの月曜定休・18時開店は採用せず、現在のGoogle公開時間に統一。",
+    "飲み放題付き寿司堪能コースは一覧タイトルと価格欄が不一致のため掲載せず。",
+    "Googleリンク先foodre公式URLはHTTP404のためサイト導線には載せず、実店舗プロフィールを確認したInstagramとHotPepperを使用。"
+  ],
+  "sourcePriority": "Google Maps current public name and basic fields; official and booking pages for details",
+  "instagramDirectProfileVerified": true
+}
